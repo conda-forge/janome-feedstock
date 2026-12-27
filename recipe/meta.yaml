@@ -1,5 +1,5 @@
 {% set name = "Janome" %}
-{% set version = "0.5.2" %}
+{% set version = "0.6.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | lower }}-{{ version }}.tar.gz
-    sha256: 53ba04aa68f0a35410db418936460ab66764ac5621c655080c5f5a58b99f83ed
+    sha256: 059f4d5b27c93a0352207b9e7a9c0c01d5f1983e2cfe5bdd89a6abaed2785006
 
 build:
   number: 0
